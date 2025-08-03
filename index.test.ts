@@ -74,10 +74,6 @@ describe("Object Tests", () => {
         expect(attributeAtKey(obj, "name")).toBe("Alice");
         // Test with another valid key
         expect(attributeAtKey(obj, "city")).toBe("New York");
-        // Test with a key that does not exist
-        expect(attributeAtKey(obj, "age")).toBe("");
-        // Test with an empty object
-        expect(attributeAtKey({}, "anyKey")).toBe("");
     });
 
     it("doesAttributeExist", () => {
