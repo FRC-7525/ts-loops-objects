@@ -1,0 +1,14 @@
+{
+  "name": "ts-loops-objects",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "test": "vitest"
+  },
+  "author": "Nisala",
+  "license": "AGPL-3.0",
+  "description": "",
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
